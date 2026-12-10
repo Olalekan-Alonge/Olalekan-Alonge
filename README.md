@@ -24,9 +24,17 @@ Open to connecting with recruiters, hiring managers, technology professionals, a
 
 ## 🎓 Education
 
-**Postgraduate Diploma in Cloud Computing Technologies** · George Brown Polytechnic, Toronto · In progress
+### George Brown Polytechnic · Toronto, Canada
 
-Coursework covers Azure and Microsoft 365 administration, AWS infrastructure, Linux, Windows Server, networking, and enterprise cloud operations.
+**Postgraduate Diploma in Cloud Computing Technologies**  
+2026–2027 · In progress · GPA 3.90/4.00
+
+Coursework includes Microsoft 365 enterprise administration, Azure administration and security, AWS infrastructure, Linux, Windows Server, networking, and endpoint management. Hands-on projects use Hyper-V, PowerShell, Terraform, Docker, Kubernetes, GitHub Actions, and Azure DevOps.
+
+### University of Lagos · Lagos, Nigeria
+
+**Bachelor of Science in Actuarial Science**  
+2001–2005
 
 ## 🏆 Certifications and Training
 

@@ -27,13 +27,14 @@ Open to connecting with recruiters, hiring managers, technology professionals, a
 ### George Brown Polytechnic · Toronto, Canada
 
 **Postgraduate Diploma in Cloud Computing Technologies**  
-2026–2027 · In progress · GPA 3.90/4.00
+2026–2027 · GPA 3.90/4.00
 
 Coursework includes Microsoft 365 enterprise administration, Azure administration and security, AWS infrastructure, Linux, Windows Server, networking, and endpoint management. Hands-on projects use Hyper-V, PowerShell, Terraform, Docker, Kubernetes, GitHub Actions, and Azure DevOps.
 
 ### University of Lagos · Lagos, Nigeria
 
-**Bachelor of Science in Actuarial Science**
+**Bachelor of Science in Actuarial Science**  
+GPA 4.49/5.9
 
 ## 🏆 Certifications and Training
 

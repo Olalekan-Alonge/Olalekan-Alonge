@@ -42,11 +42,15 @@ Coursework covers Azure and Microsoft 365 administration, AWS infrastructure, Li
 
 ## ☁️ Featured Projects
 
-### [AWS High-Availability Infrastructure](https://github.com/Olalekan-Alonge/aws-high-availability-infrastructure)
+### [Atelier Nord — Retail E-Commerce Infrastructure on AWS](https://github.com/Olalekan-Alonge/aws-high-availability-infrastructure)
 
 A guided infrastructure project for an e-commerce storefront. I used Terraform to provision a multi-AZ AWS deployment with EC2, an Application Load Balancer, and EC2 Auto Scaling. I documented scale-out, AWS WAF blocking, restoration from an S3 release, and CloudWatch alerting and recovery. The repository contains the architecture and test evidence.
 
-### [Microsoft 365 Enterprise Administration](https://github.com/Olalekan-Alonge/m365-enterprise-administration)
+### [Larkspur Parcel Services — Azure VM Data Protection](https://github.com/Olalekan-Alonge/azure-vm-data-protection)
+
+An Azure Backup pilot for a Windows Server VM. I deployed the VM and a Recovery Services vault and documented the daily backup policy. VM enrollment, a successful backup, and a restore test remain unverified.
+
+### [TechSolutions — Microsoft 365 Enterprise Administration](https://github.com/Olalekan-Alonge/m365-enterprise-administration)
 
 A hands-on tenant administration lab covering Microsoft 365 tenant branding, user and license automation with PowerShell and Microsoft Graph, Microsoft 365 Apps deployment, and Exchange Online shared mailboxes.
 

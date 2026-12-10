@@ -33,8 +33,7 @@ Coursework includes Microsoft 365 enterprise administration, Azure administratio
 
 ### University of Lagos · Lagos, Nigeria
 
-**Bachelor of Science in Actuarial Science**  
-2001–2005
+**Bachelor of Science in Actuarial Science**
 
 ## 🏆 Certifications and Training
 

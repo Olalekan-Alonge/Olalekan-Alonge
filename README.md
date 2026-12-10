@@ -20,10 +20,10 @@ Coursework covers Azure and Microsoft 365 administration, AWS infrastructure, Li
 
 | Certification | Issuer | Status |
 | --- | --- | --- |
-| Azure Administrator Associate (AZ-104) | Microsoft | Earned |
-| Azure Fundamentals (AZ-900) | Microsoft | Earned |
-| CompTIA A+ ce | CompTIA | [Earned · Credly](https://www.credly.com/badges/3b6e8e65-339d-44bd-b65b-9cbee8b8c657) |
-| AWS Certified Cloud Practitioner | AWS | In progress |
+| CompTIA A+ ce Certification | CompTIA | [Issued June 2026 · Credly](https://www.credly.com/users/olalekan-alonge) |
+| Cloud Computing, Postgraduate Certificate | George Brown Polytechnic | In progress |
+| AWS Certified Cloud Practitioner | Amazon Web Services | In progress |
+| Azure Fundamentals (AZ-900) | Microsoft | In progress |
 
 ## ☁️ Featured Projects
 

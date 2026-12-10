@@ -54,7 +54,7 @@ Coursework covers Azure and Microsoft 365 administration, AWS infrastructure, Li
 
 ## ☁️ Featured Projects
 
-### [Atelier Nord — Retail E-Commerce Infrastructure on AWS](https://github.com/Olalekan-Alonge/aws-high-availability-infrastructure)
+### [Atelier Nord — Retail E-Commerce Infrastructure on AWS](https://github.com/Olalekan-Alonge/atelier-nord)
 
 A guided infrastructure project for an e-commerce storefront. I used Terraform to provision a multi-AZ AWS deployment with EC2, an Application Load Balancer, and EC2 Auto Scaling. I documented scale-out, AWS WAF blocking, restoration from an S3 release, and CloudWatch alerting and recovery. The repository contains the architecture and test evidence.
 

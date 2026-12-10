@@ -16,14 +16,29 @@ My background in risk management informs how I approach access controls, monitor
 
 Coursework covers Azure and Microsoft 365 administration, AWS infrastructure, Linux, Windows Server, networking, and enterprise cloud operations.
 
-## 🏆 Certifications
+## 🏆 Certifications and Training
 
-| Certification | Issuer | Status |
-| --- | --- | --- |
-| CompTIA A+ ce Certification | CompTIA | [Issued June 2026 · Credly](https://www.credly.com/users/olalekan-alonge) |
-| Cloud Computing, Postgraduate Certificate | George Brown Polytechnic | In progress |
-| AWS Certified Cloud Practitioner | Amazon Web Services | In progress |
-| Azure Fundamentals (AZ-900) | Microsoft | In progress |
+### Earned credentials
+
+- **Microsoft Certified: Azure Administrator Associate (AZ-104)** · Microsoft
+- **Microsoft Certified: Azure Fundamentals (AZ-900)** · Microsoft
+- **CompTIA A+ ce** · CompTIA · [Verify on Credly](https://www.credly.com/badges/3b6e8e65-339d-44bd-b65b-9cbee8b8c657)
+- **AWS Academy Graduate – Cloud Architecting** · Certificate of completion · [Verify on Credly](https://www.credly.com/go/lQ0swcCv)
+
+### In progress
+
+- **Microsoft Certified: Azure Solutions Architect Expert (AZ-305)** · Microsoft
+- **AWS Certified Solutions Architect – Associate (SAA-C03)** · Amazon Web Services
+- **Microsoft 365 Certified: Microsoft 365 and AI Services Administrator Associate** · Microsoft
+
+### AWS training completion certificates
+
+**AWS Certified Cloud Practitioner (CLF-C02) exam review** · AWS Training & Certification
+
+- [Domain 1 Review](https://github.com/Olalekan-Alonge/olalekanalonge-portfolio/blob/main/aws-review-domain-1.png)
+- [Domain 2 Review](https://github.com/Olalekan-Alonge/olalekanalonge-portfolio/blob/main/aws-review-domain-2.png)
+- [Domain 3 Review](https://github.com/Olalekan-Alonge/olalekanalonge-portfolio/blob/main/aws-review-domain-3.png)
+- [Domain 4 Review](https://github.com/Olalekan-Alonge/olalekanalonge-portfolio/blob/main/aws-review-domain-4.png)
 
 ## ☁️ Featured Projects
 

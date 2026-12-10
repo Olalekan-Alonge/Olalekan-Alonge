@@ -54,11 +54,11 @@ Coursework covers Azure and Microsoft 365 administration, AWS infrastructure, Li
 
 ## ☁️ Featured Projects
 
-### 1. [Larkspur Parcel Services — Azure VM Data Protection](https://github.com/Olalekan-Alonge/azure-vm-data-protection)
+### 1. [Larkspur Parcel Services — Azure VM Data Protection](https://github.com/Olalekan-Alonge/larkspur-parcel-services-azure-vm-data-protection)
 
 An Azure Backup pilot for a Windows Server VM. I deployed the VM and a Recovery Services vault and documented the daily backup policy. VM enrollment, a successful backup, and a restore test remain unverified.
 
-### 2. [Atelier Nord — Retail E-Commerce Infrastructure on AWS](https://github.com/Olalekan-Alonge/atelier-nord)
+### 2. [Atelier Nord — Retail E-Commerce Infrastructure on AWS](https://github.com/Olalekan-Alonge/atelier-nord-retail-e-commerce-infrastructure-on-aws)
 
 A guided infrastructure project for an e-commerce storefront. I used Terraform to provision a multi-AZ AWS deployment with EC2, an Application Load Balancer, and EC2 Auto Scaling. I documented scale-out, AWS WAF blocking, restoration from an S3 release, and CloudWatch alerting and recovery. The repository contains the architecture and test evidence.
 

@@ -2,22 +2,17 @@
 
 **Cloud Infrastructure & Administration | Azure · AWS · Microsoft 365**
 
-I am a technology professional with 10+ years of experience in risk management and compliance, and specialized in Cloud Computing, Cloud Infrastructure, Infrastructure as Code (IaC), automation, and DevOps.
+I bring over 10 years of experience in risk management and compliance, a bachelor’s degree in Actuarial Science, and postgraduate studies in Cloud Computing Technologies at George Brown Polytechnic. My background in assessing risk and improving controls shapes how I approach cloud infrastructure, security, and operations.
 
+I build hands-on projects in Azure, AWS, and Microsoft 365, using Terraform and PowerShell to make deployments and administration repeatable. I’m interested in cloud engineering and infrastructure roles and am currently working toward becoming an expert Cloud Solution Architect.
 
+**Core focus areas**
 
-I hold a Bachelor’s degree in Actuarial Science, which developed my analytical, quantitative, problem-solving, and risk assessment skills. My professional background has strengthened my ability to evaluate processes, identify risks, improve controls, and develop practical solutions in complex business environments.
+- **Microsoft 365 and identity** · Microsoft Entra ID, Conditional Access, MFA, and Zero Trust
+- **Endpoint management and security** · Microsoft Intune and Defender
+- **Cloud infrastructure** · Microsoft Azure, AWS, and Terraform
+- **IT automation** · PowerShell, Microsoft Graph API, and AI-assisted workflows
 
-My professional background has built strong capabilities in enterprise technology, process improvement, and technical problem-solving, with a focus on reliability, accuracy, and efficient operations. This experience provides a strong foundation for my transition into cloud infrastructure, automation, and modern IT environments
-
-I further developed my technical expertise through postgraduate studies in Cloud Computing Technologies at George Brown Polytechnic, gaining hands-on experience with AWS, Microsoft Azure, Linux, networking, virtualization, system administration, DevOps, containers, and cloud infrastructure.
-A key area of my focus is Infrastructure as Code, particularly Terraform. I am developing practical skills in defining, provisioning, automating, and managing infrastructure through code, with an emphasis on consistency, scalability, repeatability, version control, and efficient cloud operations.
-
-My technical toolkit includes Terraform, Docker, Kubernetes, Jenkins, GitHub Actions, Python, SQL, Go, Prometheus, and Grafana, along with experience in CI/CD, infrastructure monitoring, networking, APIs, virtualization, and automation.
-I am focused on opportunities in Cloud Engineering, Cloud Infrastructure, Infrastructure as Code, Cloud Operations, Cloud Administration, Cloud Support, DevOps, Systems Administration, and IT Support.
-My long-term goal is to build a career in Cloud Engineering and Cloud Solution Architect, combining my technical capabilities with my extensive background in risk, compliance, analysis, and enterprise operations.
-
-Open to connecting with recruiters, hiring managers, technology professionals, and organizations seeking professionals who can bridge business experience with practical cloud and infrastructure skills.
 [Portfolio](https://olalekan.cloud) · [LinkedIn](https://www.linkedin.com/in/olalekanalonge/)
 
 ---
